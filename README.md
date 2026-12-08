@@ -5,25 +5,19 @@
             bottom: 20px;">
 <p> 
     <b style="font-size: 20px; 
-              padding-right: 10px;"> Estudante de Engenharia de Software - 
+              padding-right: 10px;"> Estudante de Engenharia de Software - 3/8 Semestres 
+</div>
     </b> 
     <img src="./assets/fiap_logo.png" 
     alt="FIAP" 
-    width="50" 
-    height="50" 
+    width="85" 
+    height="85" 
     style="
     position: relative; 
     top: 20px; 
     border-radius: 10px;
     ">
 </p>
-
-<p style="
-font-size: 18px; 
-position: relative; 
-bottom: 20px;
-"> 3/8 Semestres<p>
-</div>
 
 
 ## LINGUAGENS E TÈCNOLOGIAS 🛠️
