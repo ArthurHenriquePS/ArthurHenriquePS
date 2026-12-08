@@ -41,13 +41,8 @@ width: max-content;
 height: 80px;
 align-items: center;
 ">
-<div style="
-border: 2px solid #458649;
-border-radius: 15px;
-background-color: #292929;
-">
+
 <img src="./assets/Python.svg" alt="Python" style="width: 60px; height: 60px;">
-</div>
 <img src="./assets/JavaScript.svg" alt="JavaScript" style="width: 60px; height: 60px;">
 <img src="./assets/PHP.svg" alt="PHP" style="width: 60px; height: 60px;">
 <img src="./assets/Java.svg" alt="Java" style="width: 60px; height: 60px;">
